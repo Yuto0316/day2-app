@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply font-sans text-base text-gray-900 dark:text-gray-100;
+  }
+}
+
+/* Apple-style focus ring */
+@layer utilities {
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+    --tw-ring-color: #007AFF;
+  }
+  .dark .focus-ring:focus-visible {
+    --tw-ring-offset-color: #1c1c1e;
+  }
+}
